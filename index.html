@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coffee Bag Size, Bulk Density &amp; Degassing Valve Calculator (100g – 2kg)</title>
+  <meta name="description" content="Free specialty coffee pouch size calculator (250g, 340g/12oz, 500g, 1kg whole bean vs ground), OTR/WVTR film barrier selector &amp; 1:1 valve dieline reference." />
+  <link rel="canonical" href="https://alicewu1235647.github.io/coffee-bag-valve-size-calculator/" />
+  <style>
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:#fafaf9; color:#1c1917; line-height:1.6; }
+    header { background:#292524; color:#fafaf9; padding:38px 20px; }
+    .wrap { max-width:980px; margin:0 auto; }
+    .tag { display:inline-block; background:#78350f; color:#fef3c7; font-size:12px; font-weight:700; padding:4px 10px; border-radius:999px; }
+    h1 { margin:12px 0 8px; font-size:clamp(24px,3.6vw,34px); }
+    .panel { background:#fff; border:1px solid #e7e5e4; border-radius:12px; padding:24px; margin:24px 0; }
+    .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+    @media(max-width:720px){ .grid2 { grid-template-columns:1fr; } }
+    label { display:block; font-size:13px; font-weight:600; margin-bottom:12px; color:#57534e; }
+    select, input { width:100%; padding:9px 10px; border:1px solid #d6d3d1; border-radius:6px; font-size:15px; margin-top:4px; }
+    .res { background:#fef3c7; border:1px solid #f59e0b; border-radius:10px; padding:18px; }
+    .res h3 { margin:0 0 10px; color:#78350f; }
+    .btn { display:inline-block; background:#b45309; color:#fff; padding:10px 16px; border-radius:8px; text-decoration:none; font-weight:600; font-size:14px; margin-right:8px; margin-top:8px; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { border-bottom:1px solid #e7e5e4; padding:10px 8px; text-align:left; }
+    th { background:#f5f5f4; }
+    footer { border-top:1px solid #e7e5e4; padding:24px 20px; font-size:13px; color:#57534e; background:#fff; }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <span class="tag">Roaster Packaging Engineering Tool · 1:1 mm Specs</span>
+    <h1>Specialty Coffee Bag Size, Roast Density &amp; Valve Placement Calculator</h1>
+    <p style="color:#d6d3d1;max-width:760px">Calculate outer pouch dimensions (mm), headspace clearance for ultrasonic one-way CO<sub>2</sub> degassing valves, and OTR/WVTR barrier laminate selection for 100g to 2kg roasted coffee.</p>
+    <a class="btn" href="https://www.bestpackfactory.com/dielines/coffee-bag-250g-valve-dieline">Download 250g Valve Dieline (PDF/DXF) →</a>
+    <a class="btn" style="background:#44403c" href="https://www.bestpackfactory.com/dielines/coffee-bag-500g-flat-bottom-dieline">500g Flat-Bottom Box Pouch Dieline →</a>
+  </div>
+</header>
+<main class="wrap">
+  <section class="panel">
+    <h2 style="margin-top:0">Interactive Coffee Pouch Dimension Estimator</h2>
+    <div class="grid2">
+      <div>
+        <label>Net Coffee Weight (grams)
+          <input type="number" id="grams" value="250" min="50" max="3000" step="10" />
+        </label>
+        <label>Roast Level &amp; Grind State (Bulk Density)
+          <select id="roast">
+            <option value="0.36">Dark Roast Whole Bean (~0.36 g/cm³ — largest volume)</option>
+            <option value="0.40" selected>Medium Roast Whole Bean (~0.40 g/cm³ — specialty standard)</option>
+            <option value="0.43">Light Roast Whole Bean (~0.43 g/cm³ — denser bean)</option>
+            <option value="0.48">Ground Filter / Espresso (~0.48 g/cm³ — compact pack)</option>
+          </select>
+        </label>
+        <label>Pouch Format
+          <select id="format">
+            <option value="doypack" selected>Stand-Up Doypack (Bottom Gusset + Pocket/Press Zipper)</option>
+            <option value="flatbottom">8-Panel Flat-Bottom Box Pouch (Side Gussets + Pocket Zipper)</option>
+          </select>
+        </label>
+      </div>
+      <div class="res" id="outBox"></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2 style="margin-top:0">Coffee Barrier Laminate OTR / WVTR Comparison</h2>
+    <table>
+      <thead><tr><th>Laminate Structure</th><th>OTR (cc/m²/24h)</th><th>WVTR (g/m²/24h)</th><th>Target Shelf Life &amp; EU PPWR Note</th></tr></thead>
+      <tbody>
+        <tr><td><strong>MOPP / ALU 7µm / LLDPE</strong></td><td>&lt; 0.5</td><td>&lt; 0.5</td><td>12–18 months whole bean; highest aroma &amp; UV protection</td></tr>
+        <tr><td><strong>Kraft 50g / VMPET / LLDPE</strong></td><td>&lt; 1.5</td><td>&lt; 1.8</td><td>9–12 months; natural kraft tactile look</td></tr>
+        <tr><td><strong>BOPE / EVOH-PE (Mono-PE) + PE Valve</strong></td><td>&lt; 2.5</td><td>&lt; 3.5</td><td>6–9 months; &ge;95% mono-PE recyclable stream ready</td></tr>
+      </tbody>
+    </table>
+    <p style="margin:14px 0 0;font-size:14px">
+      <strong>Custom Manufacturing (MOQ 500 PCS):</strong>
+      <a href="https://www.bestpackfactory.com/products/coffee-bags.html">Custom Coffee Bags</a> ·
+      <a href="https://www.bestpackfactory.com/products/250g-coffee-bags-with-valve.html">250g Valve Coffee Bags</a> ·
+      <a href="https://www.bestpackfactory.com/products/500g-flat-bottom-coffee-bags.html">500g Flat-Bottom Coffee Bags</a> ·
+      <a href="https://www.bestpackfactory.com/products.html">Full 6-Line Packaging Catalog</a>
+    </p>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    Engineered by <strong>BestPackFactory</strong> (Shenzhen Color Printing Paper Packaging Co., Ltd.) · <a href="https://www.bestpackfactory.com/dielines">18 Free 1:1 CAD Dielines</a> · Quote: <code>lisa@colorprintingpackage.com</code> · WhatsApp <code>+86 158 8653 0985</code>
+  </div>
+</footer>
+<script>
+  function calc() {
+    const g = Math.max(50, Number(document.getElementById('grams').value) || 250);
+    const dens = Number(document.getElementById('roast').value) || 0.40;
+    const fmt = document.getElementById('format').value;
+    const bulkVolCm3 = Math.round(g / dens);
+    const totalVolCm3 = Math.round(bulkVolCm3 * 1.28); // 28% headspace for CO2 degassing + zipper seal
+    const scale = Math.cbrt(totalVolCm3 / 800);
+    let W, H, D, url;
+    if (fmt === 'doypack') {
+      W = Math.round(130 * scale / 5) * 5;
+      H = Math.round(225 * scale / 5) * 5;
+      D = Math.round(80 * scale / 5) * 5;
+      url = 'https://www.bestpackfactory.com/dielines/coffee-bag-250g-valve-dieline';
+    } else {
+      W = Math.round(125 * scale / 5) * 5;
+      H = Math.round(220 * scale / 5) * 5;
+      D = Math.round(80 * scale / 5) * 5;
+      url = 'https://www.bestpackfactory.com/dielines/coffee-bag-500g-flat-bottom-dieline';
+    }
+    const valveCenterTop = Math.max(55, Math.round(H * 0.30));
+    document.getElementById('outBox').innerHTML = `
+      <h3>Recommended 1:1 Pouch Blank</h3>
+      <p style="margin:4px 0"><strong>Outer Size (W × H × Gusset):</strong> <code>${W} × ${H} × ${D} mm</code></p>
+      <p style="margin:4px 0"><strong>Bean Bulk Volume:</strong> ~${bulkVolCm3} cm³ (Pack Volume w/ Headspace: ~${totalVolCm3} cm³)</p>
+      <p style="margin:4px 0"><strong>One-Way Valve Centre:</strong> <code>${valveCenterTop} mm</code> from top edge (keep 15 mm clear artwork zone around Ø22 mm valve)</p>
+      <p style="margin:4px 0"><strong>Zipper Dead-Zone:</strong> Reserve top <code>25–30 mm</code> above zipper track</p>
+      <a class="btn" href="${url}">Open Parametric CAD Dieline &amp; Export PDF/DXF →</a>
+    `;
+  }
+  ['grams','roast','format'].forEach(id => document.getElementById(id).addEventListener('input', calc));
+  calc();
+</script>
+</body>
+</html>
